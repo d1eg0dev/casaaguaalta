@@ -334,14 +334,18 @@ header{padding:0 20px;height:58px}.nav-links,.nav-cta{display:none}.hamburger{di
     background-color: #000;
 }
 
-/* Ajuste de altura para Mobile */
-@media (max-width: 768px) 
+    /* Ajuste de altura para Mobile */
+@media (max-width: 768px) {
+    .hero {
+        height: 100vh !important; 
+    }
+}
 
 /* ══ CONTENIDO (CAPAS SUPERIORES) ══ */
 .hero-overlay {
     position: absolute;
     inset: 0;
-    background: rgba(0, 0, 0, 0.2); /* Oscurece un poco el video para leer mejor */
+    background: rgba(0, 0, 0, 0.2);
     z-index: 1;
 }
 
@@ -350,38 +354,32 @@ header{padding:0 20px;height:58px}.nav-links,.nav-cta{display:none}.hamburger{di
     position: relative;
     z-index: 2;
     width: 100%;
-    /* 1. Controlamos el ancho máximo para que el texto no toque los bordes en monitores grandes */
     max-width: 1440px; 
-    margin: 0 auto; /* Centra el contenedor del contenido */
-    
-    /* 2. Ajustamos los márgenes: 0 arriba, 80px a los lados, 100px abajo */
+    margin: 0 auto; 
     padding: 0 80px 100px 80px; 
-    
-    /* Asegura que el contenido se alinee a la izquierda dentro del max-width */
     box-sizing: border-box;
 }
 
-/* Ajuste específico para los textos internos */
 .hero-inner h1 {
-    max-width: 900px; /* Evita que el título se rompa en líneas muy largas */
+    max-width: 900px;
     margin-bottom: 1.5rem;
 }
 
 .hero-inner p:not(.eyebrow) {
-    max-width: 550px; /* Mantiene el párrafo legible y compacto como en tu captura */
+    max-width: 550px;
     margin-bottom: 2.5rem;
 }
 
 /* Ajuste de Padding para Mobile */
 @media (max-width: 768px) {
     .hero-inner {
-        padding: 0 30px 60px 30px; /* Más aire a los lados y abajo en móvil */
+        padding: 0 30px 60px 30px; 
     }
 }
 
 /* ══ TIPOGRAFÍA ══ */
 .hero-inner .eyebrow {
-    font-family: var(--font-sans); /* Asegúrate de tener estas variables o cámbialas por sans-serif */
+    font-family: var(--font-sans);
     text-transform: uppercase;
     letter-spacing: 0.2em;
     font-size: 0.9rem;
@@ -389,7 +387,7 @@ header{padding:0 20px;height:58px}.nav-links,.nav-cta{display:none}.hamburger{di
 }
 
 .hero-inner h1 {
-    font-size: clamp(2.5rem, 6vw, 4.5rem); /* Tamaño fluido entre móvil y desktop */
+    font-size: clamp(2.5rem, 6vw, 4.5rem); 
     line-height: 1.1;
     color: #fff;
     margin-bottom: 1.5rem;
@@ -398,7 +396,7 @@ header{padding:0 20px;height:58px}.nav-links,.nav-cta{display:none}.hamburger{di
 
 .hero-inner h1 em {
     font-style: italic;
-    font-family: var(--font-serif); /* Cambia a serif si la tienes */
+    font-family: var(--font-serif);
 }
 
 .hero-inner p:not(.eyebrow) {
@@ -415,7 +413,7 @@ header{padding:0 20px;height:58px}.nav-links,.nav-cta{display:none}.hamburger{di
     gap: 15px;
     flex-wrap: wrap;
 }
-
+    
 </style>
 </head>
 <body>
