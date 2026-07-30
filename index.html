@@ -355,6 +355,17 @@ footer{background:var(--cream-dk);padding:64px 48px 32px}
     header{padding:0 20px;height:58px}
     .nav-links,.nav-cta{display:none}
     .hamburger{display:flex}
+    .hero {
+        height: 70vh !important; /* Cambia el alto de 100% de la pantalla a 70% */
+        min-height: 450px !important; /* Reduce la altura mínima que antes era 680px */
+    }
+
+    .hero-inner {
+        padding: 0 30px 40px 30px; /* Reducimos un poco el margen inferior para que el texto no quede tan arriba */
+    }
+    .hero-media {
+        object-position: right center; /* Fuerza a que la imagen se enfoque arriba en lugar del centro */
+    }
     .split{grid-template-columns:1fr;gap:32px}
     .stats,.cards{grid-template-columns:1fr}
     .suites-top,.suites-bot{grid-template-columns:1fr}
